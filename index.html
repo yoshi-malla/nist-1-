@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NIST College — Nurturing Innovation, Shaping Futures</title>
+  <meta name="description" content="NIST College — National Institute of Science and Technology. Programs, admissions, news, and contact." />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Simple CSS: responsive, accessible, modern look -->
+  <style>
+    :root{
+      --blue-100: #eaf4ff;
+      --blue-500: #1f7bd7;
+      --blue-600: #1666c1;
+      --muted: #6b7280;
+      --card-bg: #ffffff;
+      --max-width: 1100px;
+      --radius: 12px;
+      color-scheme: light;
+      font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background: linear-gradient(180deg,var(--blue-100),#fff);
+      color:#0f172a;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding-bottom:40px;
+    }
+    .container{max-width:var(--max-width);margin:0 auto;padding:24px}
+
+    /* NAV */
+    header{background:transparent;position:sticky;top:12px;z-index:50;padding:8px 0}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,var(--blue-500),var(--blue-600));display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    nav ul{list-style:none;display:flex;gap:14px;margin:0;padding:0;align-items:center}
+    nav a{color:var(--blue-600);text-decoration:none;font-weight:600;padding:8px;border-radius:8px}
+    nav a:hover, nav a[aria-current="page"]{background:rgba(17,92,189,0.08)}
+    .cta{background:var(--blue-600);color:white;padding:10px 14px;border-radius:10px;text-decoration:none}
+
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr;gap:18px;align-items:center;padding:36px;border-radius:var(--radius);background:linear-gradient(180deg,rgba(255,255,255,0.6),rgba(255,255,255,0.35));box-shadow:0 6px 24px rgba(15,23,42,0.06)}
+    .hero-inner{display:flex;flex-direction:column;gap:16px}
+    .hero h1{font-size:clamp(26px,4.5vw,44px);margin:0}
+    .hero p{margin:0;color:var(--muted)}
+    .hero-buttons{display:flex;gap:12px}
+    .quick-links{display:flex;gap:10px;flex-wrap:wrap}
+
+    /* GRID SECTIONS */
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card{background:var(--card-bg);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+
+    /* PROGRAMS */
+    .programs{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+    .program{padding:14px;border-radius:10px;border:1px solid rgba(15,23,42,0.04)}
+    .program h4{margin:0 0 6px 0}
+    .muted{color:var(--muted)}
+
+    /* NEWS */
+    .news-list{display:grid;gap:12px}
+    .news-item{display:flex;gap:12px;align-items:flex-start}
+    .news-item img{width:96px;height:64px;border-radius:8px;object-fit:cover}
+
+    /* CONTACT */
+    .contact-grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    .map-placeholder{background:linear-gradient(90deg,var(--blue-100),#fff);height:220px;border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+    form{display:flex;flex-direction:column;gap:10px}
+    input,textarea,select{padding:10px;border-radius:8px;border:1px solid rgba(15,23,42,0.08);font-family:inherit}
+    button{padding:10px;border-radius:8px;border:none;background:var(--blue-600);color:white;font-weight:600}
+
+    footer{margin-top:32px;padding:24px 0;color:var(--muted);font-size:14px}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .grid-2{grid-template-columns:1fr}
+      .contact-grid{grid-template-columns:1fr}
+      nav ul{display:none}
+      .mobile-menu{display:block}
+    }
+    @media (min-width:881px){
+      .mobile-menu{display:none}
+    }
+
+    /* Small helpers */
+    .badge{display:inline-block;padding:6px 8px;border-radius:999px;background:rgba(17,92,189,0.08);color:var(--blue-600);font-weight:600}
+    .ks{font-size:13px;color:var(--muted)}
+
+  </style>
+</head>
+<body>
+  <div class="container" id="top">
+    <header>
+      <div class="nav" role="navigation" aria-label="Main navigation">
+        <div class="brand">
+          <div class="logo" aria-hidden="true">N</div>
+          <div>
+            <div style="font-weight:700">NIST College</div>
+            <div style="font-size:12px;color:var(--muted);margin-top:2px">Nurturing Innovation, Shaping Futures</div>
+          </div>
+        </div>
+
+        <nav>
+          <ul>
+            <li><a href="#home" data-link>Home</a></li>
+            <li><a href="#about" data-link>About</a></li>
+            <li><a href="#programs" data-link>Programs</a></li>
+            <li><a href="#admissions" data-link>Admissions</a></li>
+            <li><a href="#news" data-link>News & Events</a></li>
+            <li><a href="#contact" data-link>Contact</a></li>
+          </ul>
+        </nav>
+
+        <div style="display:flex;gap:10px;align-items:center">
+          <a class="cta" href="#admissions" data-link>Apply Now</a>
+          <button class="mobile-menu" aria-label="Open menu" onclick="toggleMobileMenu()">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <main>
+      <section id="home" class="hero" aria-labelledby="home-heading">
+        <div class="hero-inner">
+          <div class="badge">Established 2005 • Biratnagar, Nepal</div>
+          <h1 id="home-heading">NIST College — Nurturing Innovation, Shaping Futures</h1>
+          <p class="ks">At NIST we blend strong academics with hands-on learning. Explore our programs, learn about admissions, and join a vibrant campus community focused on research, leadership and professional growth.</p>
+
+          <div class="hero-buttons">
+            <div class="quick-links">
+              <a href="#programs" data-link>Programs</a>
+              <a href="#admissions" data-link>Admissions</a>
+              <a href="#news" data-link>News & Events</a>
+              <a href="#contact" data-link>Contact</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TWO-COLUMN: About + Highlights -->
+      <section style="margin-top:20px" aria-labelledby="about">
+        <div class="grid-2">
+          <div class="card" id="about">
+            <h2>About NIST College</h2>
+            <p class="muted">NIST College (National Institute of Science and Technology) is committed to delivering quality higher education in science, technology, management and humanities. We emphasize applied learning, research, and community service.</p>
+            <hr style="margin:14px 0">
+            <h3>Why Choose NIST?</h3>
+            <ul>
+              <li>Experienced faculty and research-driven programs</li>
+              <li>Industry partnerships and internship opportunities</li>
+              <li>Scholarships and financial aid</li>
+              <li>Active student clubs and campus life</li>
+            </ul>
+          </div>
+
+          <aside class="card" aria-labelledby="director">
+            <h3 id="director">Message from the Director</h3>
+            <div style="display:flex;gap:12px;align-items:center">
+              <img src="https://via.placeholder.com/84" alt="Director photo" style="width:84px;height:84px;border-radius:10px;object-fit:cover">
+              <div>
+                <p style="margin:0;font-weight:600">Dr. Sita Sharma</p>
+                <p class="muted" style="margin:6px 0 0 0">"At NIST we inspire curiosity and prepare students to become leaders in their fields."</p>
+              </div>
+            </div>
+            <hr style="margin:12px 0">
+            <div>
+              <strong>History & Milestones</strong>
+              <ul class="muted">
+                <li>2005 — College founded</li>
+                <li>2010 — First research center launched</li>
+                <li>2018 — New IT & Innovation block opened</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Programs -->
+      <section id="programs" style="margin-top:20px">
+        <h2>Academic Programs</h2>
+        <p class="muted">We offer undergraduate and graduate programs across Science, Management, IT and Humanities.</p>
+        <div class="programs" style="margin-top:12px">
+          <article class="program" aria-labelledby="p1">
+            <h4 id="p1">BSc Computer Science</h4>
+            <p class="muted">Duration: 4 years — Degree: BSc</p>
+            <p>Core topics: programming, data structures, databases, AI fundamentals, software engineering.</p>
+          </article>
+
+          <article class="program" aria-labelledby="p2">
+            <h4 id="p2">BBA — Management</h4>
+            <p class="muted">Duration: 4 years — Degree: BBA</p>
+            <p>Focus on business fundamentals, finance, marketing and entrepreneurship.</p>
+          </article>
+
+          <article class="program" aria-labelledby="p3">
+            <h4 id="p3">BA — Humanities</h4>
+            <p class="muted">Duration: 3 years — Degree: BA</p>
+            <p>Courses in communication, social studies, and applied arts.</p>
+          </article>
+
+          <article class="program" aria-labelledby="p4">
+            <h4 id="p4">MSc — Data Science</h4>
+            <p class="muted">Duration: 2 years — Degree: MSc</p>
+            <p>Advanced topics: machine learning, statistics, data visualization, research project.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Admissions -->
+      <section id="admissions" style="margin-top:20px">
+        <div class="grid-2">
+          <div class="card">
+            <h2>Admissions</h2>
+            <p class="muted">Open for applications year-round. Below are the simplified steps to apply.</p>
+            <ol>
+              <li>Check program requirements and deadlines.</li>
+              <li>Fill the online application or download the form.</li>
+              <li>Submit transcripts and required documents.</li>
+              <li>Attend interview (if applicable) and await decision.</li>
+            </ol>
+            <p><strong>Scholarships:</strong> Merit-based and need-based scholarships available. Contact admissions for eligibility details.</p>
+            <a href="#" class="cta" style="display:inline-block;margin-top:8px">Download Application (PDF)</a>
+          </div>
+
+          <aside class="card">
+            <h3>Quick Facts</h3>
+            <p class="muted">Student intake — Undergraduate & Graduate. International students welcome. Internships through partner companies.</p>
+            <hr style="margin:12px 0">
+            <div>
+              <p style="margin:0"><strong>Contact Admissions</strong></p>
+              <p class="muted" style="margin:6px 0 0 0">admissions@nist.edu.np • +977-21-555-123</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- News & Events -->
+      <section id="news" style="margin-top:20px">
+        <h2>News & Events</h2>
+        <div class="grid-2">
+          <div class="card">
+            <div class="news-list">
+              <article class="news-item">
+                <img src="https://via.placeholder.com/160x120" alt="Orientation event">
+                <div>
+                  <h4 style="margin:0">Orientation Week — New Students</h4>
+                  <p class="muted">Aug 15, 2025 • Orientation activities for incoming students and parents.</p>
+                </div>
+              </article>
+
+              <article class="news-item">
+                <img src="https://via.placeholder.com/160x120" alt="Research symposium">
+                <div>
+                  <h4 style="margin:0">Research & Innovation Symposium</h4>
+                  <p class="muted">Sep 28, 2025 • Faculty and student research presentations.</p>
+                </div>
+              </article>
+
+            </div>
+          </div>
+
+          <aside class="card">
+            <h3>Upcoming Events</h3>
+            <ul class="muted">
+              <li>Nov 10, 2025 — Guest Lecture: Career in Data Science</li>
+              <li>Dec 5, 2025 — Inter-college Sports Meet</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" style="margin-top:20px">
+        <h2>Contact Us</h2>
+        <div class="contact-grid">
+          <div class="card">
+            <div class="map-placeholder" role="img" aria-label="Map showing the location of NIST College in Biratnagar, Nepal">
+              Map: NIST College — Biratnagar (Embed when available)
+            </div>
+
+            <div style="margin-top:12px;display:flex;gap:12px;flex-wrap:wrap">
+              <div>
+                <strong>Address</strong>
+                <div class="muted">Biratnagar, Morang, Nepal</div>
+              </div>
+
+              <div>
+                <strong>Phone</strong>
+                <div class="muted">+977-21-555-123</div>
+              </div>
+
+              <div>
+                <strong>Email</strong>
+                <div class="muted">info@nist.edu.np</div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="card">
+            <h3>Send a Message</h3>
+            <!-- Note: this form is a frontend demo — replace action with a server endpoint to collect messages -->
+            <form id="contactForm" onsubmit="submitContact(event)" aria-label="Contact form">
+              <label class="ks">Name
+                <input type="text" name="name" id="name" required aria-required="true">
+              </label>
+
+              <label class="ks">Email
+                <input type="email" name="email" id="email" required>
+              </label>
+
+              <label class="ks">Subject
+                <input type="text" name="subject" id="subject">
+              </label>
+
+              <label class="ks">Message
+                <textarea name="message" id="message" rows="5" required></textarea>
+              </label>
+
+              <button type="submit">Send Message</button>
+              <div id="contactResult" role="status" aria-live="polite" style="margin-top:8px"></div>
+            </form>
+          </aside>
+        </div>
+      </section>
+
+      <footer>
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px">
+          <div>© <strong>NIST College</strong> 2005 — <span id="year"></span>. All rights reserved.</div>
+          <div class="ks">Follow us: <a href="#">Facebook</a> • <a href="#">LinkedIn</a> • <a href="#">Instagram</a></div>
+        </div>
+      </footer>
+    </main>
+
+  </div>
+
+  <!-- JavaScript: navigation, contact form (demo), small accessibility helpers -->
+  <script>
+    // Set current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Smooth scrolling for internal links
+    document.querySelectorAll('[data-link]').forEach(el=>{
+      el.addEventListener('click', (e)=>{
+        e.preventDefault();
+        const target = document.querySelector(el.getAttribute('href')) || document.getElementById(el.getAttribute('href').substring(1));
+        if(target){
+          target.scrollIntoView({behavior:'smooth', block:'start'});
+        }
+      });
+    });
+
+    // Simple contact form demo handler
+    function submitContact(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const result = document.getElementById('contactResult');
+      if(!name || !email || !message){
+        result.textContent = 'Please fill all required fields.';
+        return;
+      }
+      // Demo: Show a success message. Replace with actual network call to server when available.
+      result.textContent = 'Thanks, ' + name + '. Your message has been recorded (demo).';
+      e.target.reset();
+    }
+
+    // Mobile menu toggle (basic)
+    function toggleMobileMenu(){
+      const menu = document.querySelector('nav ul');
+      if(menu.style.display === 'flex') menu.style.display = 'none';
+      else menu.style.display = 'flex';
+      menu.style.flexDirection = 'column';
+      menu.style.background = 'white';
+      menu.style.padding = '12px';
+      menu.style.borderRadius = '10px';
+      menu.style.boxShadow = '0 6px 18px rgba(15,23,42,0.06)';
+      menu.style.position = 'absolute';
+      menu.style.right = '24px';
+      menu.style.top = '72px';
+    }
+
+    // Keyboard navigation: allow ESC to close mobile menu
+    document.addEventListener('keydown', (e)=>{
+      if(e.key === 'Escape'){
+        const menu = document.querySelector('nav ul');
+        if(menu) menu.style.display = 'none';
+      }
+    });
+
+    // Set first nav link as active depending on scroll position (basic)
+    const sections = document.querySelectorAll('main section[id]');
+    window.addEventListener('scroll', ()=>{
+      let current = '';
+      sections.forEach(sec=>{
+        const rect = sec.getBoundingClientRect();
+        if(rect.top <= 120) current = sec.id;
+      });
+      document.querySelectorAll('nav a').forEach(a=>{
+        a.removeAttribute('aria-current');
+        if(a.getAttribute('href') === '#' + current) a.setAttribute('aria-current','page');
+      });
+    });
+  </script>
+</body>
+</html>
